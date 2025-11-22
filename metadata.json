@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 照片管家",
+  "description": "一个智能照片管理工具，让 Gemini AI 帮你挑选、整理并讲述你的回忆。",
+  "requestFramePermissions": []
+}
